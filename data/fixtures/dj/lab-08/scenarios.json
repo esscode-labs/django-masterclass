@@ -1,0 +1,57 @@
+{
+ "flows": [
+  {
+   "id": "f1",
+   "keys": [
+    "evt-1",
+    "evt-1",
+    "evt-2"
+   ],
+   "results": [
+    "done",
+    "duplicate",
+    "done"
+   ],
+   "effects": 2
+  },
+  {
+   "id": "f2",
+   "keys": [
+    "evt-9",
+    "evt-9"
+   ],
+   "fail_first": true,
+   "results": [
+    "error",
+    "done"
+   ],
+   "effects": 1
+  }
+ ],
+ "backoff": [
+  {
+   "args": [
+    0,
+    2,
+    60
+   ],
+   "expected": 2
+  },
+  {
+   "args": [
+    3,
+    2,
+    60
+   ],
+   "expected": 16
+  },
+  {
+   "args": [
+    6,
+    2,
+    60
+   ],
+   "expected": 60
+  }
+ ]
+}

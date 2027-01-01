@@ -1,0 +1,15 @@
+{
+ "a": [],
+ "b": [
+  "ShipmentSerializer:SERIALIZER_ALL_FIELDS"
+ ],
+ "c": [
+  "ShipmentViewSet:VIEWSET_NO_PERMISSIONS",
+  "ShipmentViewSet:VIEWSET_UNSCOPED"
+ ],
+ "d": [
+  "EventSerializer:SERIALIZER_ALL_FIELDS",
+  "ShipmentViewSet:VIEWSET_UNSCOPED"
+ ],
+ "e": []
+}

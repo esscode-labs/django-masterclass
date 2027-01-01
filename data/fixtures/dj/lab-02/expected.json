@@ -1,0 +1,13 @@
+{
+ "a": [],
+ "b": [
+  "dispatch/selectors.py:stale:SELECTOR_WRITES"
+ ],
+ "c": [
+  "dispatch/services.py:close:SERVICE_TAKES_REQUEST"
+ ],
+ "d": [
+  "dispatch/services.py:close:SERVICE_NO_ATOMIC"
+ ],
+ "e": []
+}

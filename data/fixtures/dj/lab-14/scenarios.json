@@ -1,0 +1,102 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    [
+     {
+      "method": "GET",
+      "path": "/api/v1/shipments/",
+      "auth": true,
+      "writes": false,
+      "object_route": false,
+      "owner_filter": true,
+      "throttle": true,
+      "verbose_errors": false
+     },
+     {
+      "method": "POST",
+      "path": "/api/v1/login/",
+      "auth": false,
+      "writes": false,
+      "object_route": false,
+      "owner_filter": false,
+      "throttle": true,
+      "verbose_errors": false
+     }
+    ]
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    [
+     {
+      "method": "POST",
+      "path": "/api/v1/shipments/",
+      "auth": false,
+      "writes": true
+     }
+    ]
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    [
+     {
+      "method": "GET",
+      "path": "/api/v1/shipments/<id>/",
+      "auth": true,
+      "object_route": true,
+      "owner_filter": false,
+      "throttle": true
+     },
+     {
+      "method": "GET",
+      "path": "/api/v1/shipments/<id>/label/",
+      "auth": true,
+      "object_route": true,
+      "owner_filter": true
+     }
+    ]
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    [
+     {
+      "method": "POST",
+      "path": "/api/v1/token/",
+      "auth": false,
+      "writes": false,
+      "throttle": false
+     },
+     {
+      "method": "GET",
+      "path": "/api/v1/debug/",
+      "auth": true,
+      "verbose_errors": true
+     }
+    ]
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    [
+     {
+      "method": "DELETE",
+      "path": "/api/v1/shipments/<id>/",
+      "auth": false,
+      "writes": true,
+      "object_route": true,
+      "owner_filter": false,
+      "verbose_errors": true
+     }
+    ]
+   ]
+  }
+ ]
+}

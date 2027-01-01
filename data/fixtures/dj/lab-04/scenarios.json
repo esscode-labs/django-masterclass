@@ -1,0 +1,65 @@
+{
+ "kinds": [
+  {
+   "id": "k1",
+   "sql": "SELECT * FROM shipments WHERE courier_id = 7",
+   "expected": "scan"
+  },
+  {
+   "id": "k2",
+   "sql": "SELECT * FROM shipments WHERE courier_id = 7",
+   "setup": [
+    "CREATE INDEX idx_c ON shipments(courier_id)"
+   ],
+   "expected": "index"
+  },
+  {
+   "id": "k3",
+   "sql": "SELECT * FROM shipments WHERE id = 5",
+   "expected": "index"
+  }
+ ],
+ "picks": [
+  {
+   "id": "p1",
+   "sql": "SELECT * FROM shipments WHERE courier_id = 7",
+   "candidates": [
+    [
+     "idx_status",
+     "CREATE INDEX idx_status ON shipments(status)"
+    ],
+    [
+     "idx_courier",
+     "CREATE INDEX idx_courier ON shipments(courier_id)"
+    ]
+   ],
+   "expected": "idx_courier"
+  },
+  {
+   "id": "p2",
+   "sql": "SELECT * FROM shipments WHERE courier_id = 3 AND status = 'late'",
+   "candidates": [
+    [
+     "idx_created",
+     "CREATE INDEX idx_created ON shipments(created)"
+    ],
+    [
+     "idx_courier_status",
+     "CREATE INDEX idx_courier_status ON shipments(courier_id, status)"
+    ]
+   ],
+   "expected": "idx_courier_status"
+  },
+  {
+   "id": "p3",
+   "sql": "SELECT * FROM shipments WHERE lower(status) = 'late'",
+   "candidates": [
+    [
+     "idx_status",
+     "CREATE INDEX idx_status ON shipments(status)"
+    ]
+   ],
+   "expected": null
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "a": [],
+ "b": [
+  "POST /api/v1/shipments/:OPEN_WRITE"
+ ],
+ "c": [
+  "GET /api/v1/shipments/<id>/:NO_OWNER_FILTER"
+ ],
+ "d": [
+  "GET /api/v1/debug/:VERBOSE_ERRORS",
+  "POST /api/v1/token/:NO_THROTTLE"
+ ],
+ "e": [
+  "DELETE /api/v1/shipments/<id>/:OPEN_WRITE",
+  "DELETE /api/v1/shipments/<id>/:VERBOSE_ERRORS"
+ ]
+}

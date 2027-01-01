@@ -1,0 +1,102 @@
+{
+ "scenarios": [
+  {
+   "id": "never",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": null,
+     "last_ok": true,
+     "running": false,
+     "max_runtime": 600
+    },
+    1000
+   ]
+  },
+  {
+   "id": "not_due",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": 1000,
+     "last_ok": true,
+     "running": false,
+     "max_runtime": 600
+    },
+    2000
+   ]
+  },
+  {
+   "id": "due",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": 1000,
+     "last_ok": true,
+     "running": false,
+     "max_runtime": 600
+    },
+    4600
+   ]
+  },
+  {
+   "id": "failed_retry",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": 1000,
+     "last_ok": false,
+     "running": false,
+     "max_runtime": 600
+    },
+    1400
+   ]
+  },
+  {
+   "id": "failed_too_soon",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": 1000,
+     "last_ok": false,
+     "running": false,
+     "max_runtime": 600
+    },
+    1100
+   ]
+  },
+  {
+   "id": "overlap",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": 1000,
+     "last_ok": true,
+     "running": true,
+     "max_runtime": 600
+    },
+    1300
+   ]
+  },
+  {
+   "id": "stuck",
+   "args": [
+    {
+     "interval": 3600,
+     "retry_after": 300,
+     "last_start": 1000,
+     "last_ok": true,
+     "running": true,
+     "max_runtime": 600
+    },
+    1700
+   ]
+  }
+ ]
+}

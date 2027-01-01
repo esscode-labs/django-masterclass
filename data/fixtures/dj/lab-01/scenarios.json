@@ -1,0 +1,51 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "dispatch/views.py": "from .services import create_shipment\nfrom .selectors import list_shipments\n\ndef shipments(request):\n    return list_shipments(request.user)\n",
+     "dispatch/services.py": "from .models import Shipment\n\ndef create_shipment(user, data):\n    return Shipment(owner=user)\n",
+     "dispatch/models.py": "from django.db import models\n\nclass Shipment(models.Model):\n    pass\n"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "dispatch/views.py": "from .models import Shipment\n\ndef shipments(request):\n    rows = Shipment.objects.filter(owner=request.user)\n    return rows\n",
+     "dispatch/services.py": "def noop():\n    return 1\n"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "dispatch/services.py": "from dispatch.views import render_summary\n\ndef close(shipment):\n    return render_summary(shipment)\n",
+     "dispatch/views.py": "def render_summary(s):\n    return str(s)\n"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "dispatch/models.py": "from . import services\nfrom django.db import models\n\nclass Shipment(models.Model):\n    def close(self):\n        services.close(self)\n",
+     "api/views.py": "import json\n\ndef health(request):\n    return json.dumps({'ok': True})\n"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "dispatch/views.py": "from .models import Shipment\n\nobjects_count = 3\n\ndef f(request):\n    return Shipment.objects.count()\n",
+     "dispatch/models.py": "from .selectors import open_shipments\n",
+     "dispatch/services.py": "from .models import Shipment\nfrom .views_helpers import x\n"
+    }
+   ]
+  }
+ ]
+}

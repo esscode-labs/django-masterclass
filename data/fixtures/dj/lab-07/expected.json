@@ -1,0 +1,15 @@
+{
+ "a": [],
+ "b": [
+  "ping:TASK_TAKES_OBJECT",
+  "send_label:NO_TIME_LIMIT",
+  "send_label:TASK_TAKES_OBJECT"
+ ],
+ "c": [
+  "create:DELAY_IN_ATOMIC"
+ ],
+ "d": [],
+ "e": [
+  "retrying:TASK_TAKES_OBJECT"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    [
+     {
+      "name": "enable_route_hints",
+      "owner": "dispatch-team",
+      "expires_day": 200,
+      "permanent": false
+     },
+     {
+      "name": "kill_sms_sending",
+      "owner": "ops",
+      "expires_day": null,
+      "permanent": true
+     }
+    ],
+    150
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    [
+     {
+      "name": "route_hints",
+      "owner": "dispatch-team",
+      "expires_day": 200,
+      "permanent": false
+     }
+    ],
+    150
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    [
+     {
+      "name": "enable_bulk_labels",
+      "owner": "",
+      "expires_day": null,
+      "permanent": false
+     },
+     {
+      "name": "enable_eta_v2",
+      "owner": "routing",
+      "expires_day": 120,
+      "permanent": false
+     }
+    ],
+    150
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    [
+     {
+      "name": "kill_payments",
+      "owner": "ops",
+      "expires_day": 10,
+      "permanent": true
+     },
+     {
+      "name": "enable_a",
+      "expires_day": 150,
+      "permanent": false
+     },
+     {
+      "name": "enable_b",
+      "owner": "x",
+      "expires_day": 150,
+      "permanent": false
+     }
+    ],
+    150
+   ]
+  }
+ ]
+}

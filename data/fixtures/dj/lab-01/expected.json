@@ -1,0 +1,16 @@
+{
+ "a": [],
+ "b": [
+  "dispatch/views.py:VIEW_USES_ORM"
+ ],
+ "c": [
+  "dispatch/services.py:SERVICE_IMPORTS_VIEWS"
+ ],
+ "d": [
+  "dispatch/models.py:MODEL_IMPORTS_SERVICES"
+ ],
+ "e": [
+  "dispatch/models.py:MODEL_IMPORTS_SERVICES",
+  "dispatch/views.py:VIEW_USES_ORM"
+ ]
+}

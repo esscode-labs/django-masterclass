@@ -1,0 +1,34 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    "class ShipmentSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Shipment\n        fields = ['id', 'status']\n\nclass ShipmentViewSet(viewsets.ModelViewSet):\n    permission_classes = [IsAuthenticated]\n    serializer_class = ShipmentSerializer\n    def get_queryset(self):\n        return Shipment.objects.filter(owner=self.request.user)\n"
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    "class ShipmentSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Shipment\n        fields = '__all__'\n"
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    "class ShipmentViewSet(viewsets.ModelViewSet):\n    queryset = Shipment.objects.all()\n    serializer_class = ShipmentSerializer\n"
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    "class ShipmentViewSet(ModelViewSet):\n    permission_classes = [IsAuthenticated]\n    queryset = Shipment.objects.all()\n\nclass EventSerializer(serializers.ModelSerializer):\n    class Meta:\n        model = Event\n        exclude = ['secret_note']\n"
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    "class HealthView(APIView):\n    permission_classes = []\n    def get(self, request):\n        return Response({'ok': True})\n\nclass Helper:\n    queryset = Thing.objects.all()\n"
+   ]
+  }
+ ]
+}

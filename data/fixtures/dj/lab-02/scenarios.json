@@ -1,0 +1,46 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    {
+     "dispatch/selectors.py": "def open_shipments(courier):\n    return Shipment.objects.filter(courier=courier, status='open')\n",
+     "dispatch/services.py": "from django.db import transaction\n\ndef assign(shipment, courier):\n    with transaction.atomic():\n        shipment.courier = courier\n        shipment.save()\n        Event.objects.create(shipment=shipment, kind='assigned')\n"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    {
+     "dispatch/selectors.py": "def stale(days):\n    rows = Shipment.objects.filter(age__gt=days)\n    rows.update(flag=True)\n    return rows\n"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    {
+     "dispatch/services.py": "def close(request, shipment):\n    shipment.status = 'closed'\n    return shipment\n"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    {
+     "dispatch/services.py": "def close(shipment):\n    shipment.status = 'closed'\n    shipment.save()\n    Event.objects.create(shipment=shipment, kind='closed')\n"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    {
+     "dispatch/services.py": "from django.db import transaction\n\n@transaction.atomic\ndef close(shipment):\n    shipment.save()\n    Event.objects.create(shipment=shipment, kind='closed')\n\ndef one(shipment):\n    shipment.save()\n",
+     "dispatch/helpers.py": "def f(x):\n    x.save()\n    x.save()\n"
+    }
+   ]
+  }
+ ]
+}

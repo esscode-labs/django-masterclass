@@ -1,0 +1,16 @@
+{
+ "a": [],
+ "b": [
+  "test_runs:NO_ASSERT"
+ ],
+ "c": [
+  "test_waits:SLEEPS"
+ ],
+ "d": [
+  "test_live:REAL_NETWORK",
+  "test_live_two:REAL_NETWORK"
+ ],
+ "e": [
+  "test_any_id:UNSEEDED_RANDOM"
+ ]
+}

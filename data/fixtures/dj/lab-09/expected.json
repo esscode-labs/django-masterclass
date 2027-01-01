@@ -1,0 +1,9 @@
+{
+ "never": "run",
+ "not_due": "wait",
+ "due": "run",
+ "failed_retry": "run",
+ "failed_too_soon": "wait",
+ "overlap": "skip_overlap",
+ "stuck": "alert_stuck"
+}

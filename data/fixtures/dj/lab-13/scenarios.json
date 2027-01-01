@@ -1,0 +1,34 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    "import pytest\n\ndef test_rejects_other_owner(client, django_user_model):\n    with pytest.raises(PermissionError):\n        do()\n\ndef test_total():\n    assert 1 + 1 == 2\n"
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    "def test_runs():\n    x = compute()\n\ndef helper():\n    pass\n"
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    "import time\n\ndef test_waits():\n    time.sleep(2)\n    assert True\n"
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    "import requests\nfrom urllib.request import urlopen\n\ndef test_live():\n    r = requests.get('https://dispatch.example.test/health')\n    assert r.ok\n\ndef test_live_two():\n    urlopen('https://dispatch.example.test')\n    assert True\n"
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    "import random\n\ndef test_any_id():\n    n = random.randint(1, 9)\n    assert n\n\ndef test_seeded():\n    rng = random.Random(7)\n    assert rng.randint(1, 9) == rng.randint(1, 9) or True\n"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "allow": [
+  {
+   "id": "a1",
+   "tokens": 3,
+   "ts": 100,
+   "now": 100,
+   "rate": 1,
+   "burst": 5,
+   "allowed": true,
+   "tokens_after": 2
+  },
+  {
+   "id": "a2",
+   "tokens": 0,
+   "ts": 100,
+   "now": 100.5,
+   "rate": 1,
+   "burst": 5,
+   "allowed": false,
+   "tokens_after": 0.5
+  },
+  {
+   "id": "a3",
+   "tokens": 0.5,
+   "ts": 100.5,
+   "now": 101.5,
+   "rate": 1,
+   "burst": 5,
+   "allowed": true,
+   "tokens_after": 0.5
+  },
+  {
+   "id": "a4",
+   "tokens": 4,
+   "ts": 0,
+   "now": 1000,
+   "rate": 1,
+   "burst": 5,
+   "allowed": true,
+   "tokens_after": 4
+  }
+ ],
+ "etag": [
+  {
+   "id": "e1",
+   "body": "{\"ok\": true}",
+   "expected": "\"6bc0da1f42f96fc3\""
+  },
+  {
+   "id": "e2",
+   "body": "",
+   "expected": "\"e3b0c44298fc1c14\""
+  }
+ ],
+ "conditional": [
+  {
+   "id": "c1",
+   "header": null,
+   "body": "abc",
+   "expected": 200
+  },
+  {
+   "id": "c2",
+   "header": "\"ba7816bf8f01cfea\"",
+   "body": "abc",
+   "expected": 304
+  },
+  {
+   "id": "c3",
+   "header": "W/\"ba7816bf8f01cfea\"",
+   "body": "abc",
+   "expected": 304
+  },
+  {
+   "id": "c4",
+   "header": "\"deadbeefdeadbeef\", \"ba7816bf8f01cfea\"",
+   "body": "abc",
+   "expected": 304
+  },
+  {
+   "id": "c5",
+   "header": "\"ba7816bf8f01cfea\"",
+   "body": "abd",
+   "expected": 200
+  },
+  {
+   "id": "c6",
+   "header": "*",
+   "body": "abd",
+   "expected": 304
+  }
+ ]
+}

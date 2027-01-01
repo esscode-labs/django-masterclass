@@ -1,0 +1,96 @@
+{
+ "rows": [
+  [
+   "BOX-S",
+   10
+  ],
+  [
+   "BOX-M",
+   3
+  ],
+  [
+   "TAPE",
+   0
+  ]
+ ],
+ "moves": [
+  {
+   "id": "m1",
+   "args": [
+    "BOX-S",
+    "BOX-M",
+    4
+   ],
+   "ok": true,
+   "after": {
+    "BOX-S": 6,
+    "BOX-M": 7,
+    "TAPE": 0
+   }
+  },
+  {
+   "id": "m2",
+   "args": [
+    "BOX-S",
+    "NOPE",
+    4
+   ],
+   "ok": false,
+   "after": {
+    "BOX-S": 10,
+    "BOX-M": 3,
+    "TAPE": 0
+   }
+  },
+  {
+   "id": "m3",
+   "args": [
+    "BOX-M",
+    "BOX-S",
+    9
+   ],
+   "ok": false,
+   "after": {
+    "BOX-S": 10,
+    "BOX-M": 3,
+    "TAPE": 0
+   }
+  }
+ ],
+ "reserves": [
+  {
+   "id": "r1",
+   "sku": "BOX-M",
+   "quantities": [
+    2,
+    2,
+    1
+   ],
+   "results": [
+    true,
+    false,
+    true
+   ],
+   "after": {
+    "BOX-S": 10,
+    "BOX-M": 0,
+    "TAPE": 0
+   }
+  },
+  {
+   "id": "r2",
+   "sku": "GONE",
+   "quantities": [
+    1
+   ],
+   "results": [
+    false
+   ],
+   "after": {
+    "BOX-S": 10,
+    "BOX-M": 3,
+    "TAPE": 0
+   }
+  }
+ ]
+}

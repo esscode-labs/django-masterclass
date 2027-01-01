@@ -1,0 +1,78 @@
+{
+ "secret": "whsec_demo_not_a_real_key",
+ "sign": [
+  {
+   "id": "s1",
+   "t": 1000,
+   "body": "{\"event\": \"shipment.delivered\", \"id\": 42}",
+   "expected": "348f79812ddebbf5adcefb8505d819b12e2e2e54040dc46ea6e36d8fa0e07c50"
+  },
+  {
+   "id": "s2",
+   "t": 1001,
+   "body": "{}",
+   "expected": "d311066b373372e6b795872f48aa3984d41d17aa457c3583c5ce67f7b4858f79"
+  }
+ ],
+ "verify": [
+  {
+   "id": "v1",
+   "header": "t=1000,v1=cd64c3493cea4b38cbb3ba94a2ca6276d20b5f9739c884573ce7a8933c681d91",
+   "body": "{\"id\": 1}",
+   "now": 1100,
+   "tolerance": 300,
+   "expected": []
+  },
+  {
+   "id": "v2",
+   "header": "t=1000,v1=cd64c3493cea4b38cbb3ba94a2ca6276d20b5f9739c884573ce7a8933c681d91",
+   "body": "{\"id\": 2}",
+   "now": 1100,
+   "tolerance": 300,
+   "expected": [
+    "BAD_SIGNATURE"
+   ]
+  },
+  {
+   "id": "v3",
+   "header": "t=1000,v1=cd64c3493cea4b38cbb3ba94a2ca6276d20b5f9739c884573ce7a8933c681d91",
+   "body": "{\"id\": 1}",
+   "now": 5000,
+   "tolerance": 300,
+   "expected": [
+    "STALE"
+   ]
+  },
+  {
+   "id": "v4",
+   "header": "t=1000,v1=0000000000000000000000000000000000000000000000000000000000000000",
+   "body": "{\"id\": 1}",
+   "now": 5000,
+   "tolerance": 300,
+   "expected": [
+    "BAD_SIGNATURE",
+    "STALE"
+   ]
+  },
+  {
+   "id": "v5",
+   "header": "v1=abc",
+   "body": "{}",
+   "now": 1100,
+   "tolerance": 300,
+   "expected": [
+    "BAD_HEADER"
+   ]
+  },
+  {
+   "id": "v6",
+   "header": "t=abc,v1=00",
+   "body": "{}",
+   "now": 1100,
+   "tolerance": 300,
+   "expected": [
+    "BAD_HEADER"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "scenarios": [
+  {
+   "id": "a",
+   "args": [
+    "from celery import shared_task\n\n@shared_task(soft_time_limit=30, time_limit=60)\ndef send_label(shipment_id):\n    return shipment_id\n"
+   ]
+  },
+  {
+   "id": "b",
+   "args": [
+    "from celery import shared_task\n\n@shared_task\ndef send_label(shipment):\n    return 1\n\n@shared_task(time_limit=5)\ndef ping(user):\n    return 1\n"
+   ]
+  },
+  {
+   "id": "c",
+   "args": [
+    "from django.db import transaction\n\ndef create(data):\n    with transaction.atomic():\n        s = Shipment.objects.create(**data)\n        send_label.delay(s.id)\n    return s\n"
+   ]
+  },
+  {
+   "id": "d",
+   "args": [
+    "from django.db import transaction\n\ndef create(data):\n    with transaction.atomic():\n        s = Shipment.objects.create(**data)\n        transaction.on_commit(lambda: send_label.delay(s.id))\n    return s\n"
+   ]
+  },
+  {
+   "id": "e",
+   "args": [
+    "@app.task(bind=True, soft_time_limit=10)\ndef retrying(self, request):\n    return 1\n\ndef plain(obj):\n    return obj\n"
+   ]
+  }
+ ]
+}
