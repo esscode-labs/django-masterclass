@@ -1,6 +1,6 @@
 # Lab 6: Move and reserve stock without losing units
 
-Lesson 6 of the course 'Django Masterclass: Build Production Apps'. About 8 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
+Lesson 6 of the course 'Django at Scale: Architecture, Queries, Tasks'. About 8 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
 
 ## Task
 

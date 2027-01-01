@@ -1,6 +1,6 @@
 # Lab 5: Cut a list from many queries to one
 
-Lesson 5 of the course 'Django Masterclass: Build Production Apps'. About 7 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
+Lesson 5 of the course 'Django at Scale: Architecture, Queries, Tasks'. About 7 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
 
 ## Task
 

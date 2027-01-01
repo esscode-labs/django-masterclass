@@ -1,6 +1,6 @@
 """Registry of the lab checks. Each lab has its own module checks/lab_NN.py with `def check(d)` (d = the lab folder under
 labs/ or solutions/). A check raises checks.lib.Fail(message, hint) on failure. Labs 16 and 17 are the two capstone
-checkpoints and lab 18 is the capstone score."""
+checkpoints and lab 18 is the capstone score. Labs 19 to 24 are the real-Django layer (checks/real.py)."""
 
 from . import (
     lab_01,
@@ -21,6 +21,12 @@ from . import (
     lab_16,
     lab_17,
     lab_18,
+    lab_19,
+    lab_20,
+    lab_21,
+    lab_22,
+    lab_23,
+    lab_24,
 )
 
 CHECKS = {
@@ -42,4 +48,10 @@ CHECKS = {
     "lab-16": lab_16.check,
     "lab-17": lab_17.check,
     "lab-18": lab_18.check,
+    "lab-19": lab_19.check,
+    "lab-20": lab_20.check,
+    "lab-21": lab_21.check,
+    "lab-22": lab_22.check,
+    "lab-23": lab_23.check,
+    "lab-24": lab_24.check,
 }

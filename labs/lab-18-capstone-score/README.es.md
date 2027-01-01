@@ -1,6 +1,6 @@
 # Laboratorio 18: Calificación del proyecto final: tres notas
 
-Lección 16 del curso «Django Masterclass: construye apps listas para producción». Unos 2 minutos. Trabaja en esta carpeta; ejecuta los comandos desde la raíz del playground. Nada de esto habla con un servidor ni con una red, y no hace falta tener Django instalado.
+Lección 16 del curso «Django a escala: arquitectura, consultas y tareas». Unos 2 minutos. Trabaja en esta carpeta; ejecuta los comandos desde la raíz del playground. Nada de esto habla con un servidor ni con una red, y no hace falta tener Django instalado.
 
 ## Tarea
 

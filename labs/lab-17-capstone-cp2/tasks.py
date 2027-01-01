@@ -1,4 +1,4 @@
-"""Background work of Kestrel Dispatch (fictional)."""
+"""Background work of Rookhill Dispatch (fictional)."""
 
 from celery import shared_task
 from django.db import transaction

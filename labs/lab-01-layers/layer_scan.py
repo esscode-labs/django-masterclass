@@ -1,4 +1,4 @@
-"""Lab 1 starter: find layer breaks in the Kestrel Dispatch project.
+"""Lab 1 starter: find layer breaks in the Rookhill Dispatch project.
 
 `files` maps a path (for example "dispatch/views.py") to the text of that file. Return a sorted list of
 "path:CODE" strings (empty when fine). The layers are: views -> services -> selectors and models.

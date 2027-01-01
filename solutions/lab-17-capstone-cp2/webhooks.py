@@ -1,4 +1,4 @@
-"""Incoming webhooks of the fictional carrier Kestrel Dispatch talks to."""
+"""Incoming webhooks of the fictional carrier Rookhill Dispatch talks to."""
 
 import json
 

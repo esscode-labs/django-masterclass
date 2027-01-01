@@ -1,10 +1,10 @@
 # Lab 17: Capstone checkpoint 2: async, API and operations
 
-Lesson 16 of the course 'Django Masterclass: Build Production Apps'. About 6 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
+Lesson 16 of the course 'Django at Scale: Architecture, Queries, Tasks'. About 6 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
 
 ## Task
 
-1. Open this folder: `tasks.py`, `api.py`, `webhooks.py` and `logs.py` are the second slice of Kestrel Dispatch. They are text to read and edit; nothing here runs.
+1. Open this folder: `tasks.py`, `api.py`, `webhooks.py` and `logs.py` are the second slice of Rookhill Dispatch. They are text to read and edit; nothing here runs.
 2. Fix the findings of the starter: a task with an object parameter and no time limits, a task queued inside a transaction, a serializer that exposes all fields, a viewset with no permissions and an unscoped queryset, a webhook that trusts every caller and handles repeats, and a log line that prints a token.
 3. Keep every function and class the files define; fix them, do not delete them.
 4. Run `python -m checks lab-17`.

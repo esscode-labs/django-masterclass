@@ -1,6 +1,6 @@
 # Laboratorio 5: Reduce un listado de muchas consultas a una
 
-Lección 5 del curso «Django Masterclass: construye apps listas para producción». Unos 7 minutos. Trabaja en esta carpeta; ejecuta los comandos desde la raíz del playground. Nada de esto habla con un servidor ni con una red, y no hace falta tener Django instalado.
+Lección 5 del curso «Django a escala: arquitectura, consultas y tareas». Unos 7 minutos. Trabaja en esta carpeta; ejecuta los comandos desde la raíz del playground. Nada de esto habla con un servidor ni con una red, y no hace falta tener Django instalado.
 
 ## Tarea
 

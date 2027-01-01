@@ -1,6 +1,6 @@
 # Lab 15: Scrub logs and decide when to alert
 
-Lesson 15 of the course 'Django Masterclass: Build Production Apps'. About 8 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
+Lesson 15 of the course 'Django at Scale: Architecture, Queries, Tasks'. About 8 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
 
 ## Task
 

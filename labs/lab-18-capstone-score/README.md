@@ -1,6 +1,6 @@
 # Lab 18: Capstone score: three grades
 
-Lesson 16 of the course 'Django Masterclass: Build Production Apps'. About 2 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
+Lesson 16 of the course 'Django at Scale: Architecture, Queries, Tasks'. About 2 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
 
 ## Task
 

@@ -1,10 +1,10 @@
 # Lab 16: Capstone checkpoint 1: architecture and data
 
-Lesson 16 of the course 'Django Masterclass: Build Production Apps'. About 6 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
+Lesson 16 of the course 'Django at Scale: Architecture, Queries, Tasks'. About 6 minutes. Work in this folder; run commands from the playground root. Nothing here talks to a server or a network, and Django itself is not needed.
 
 ## Task
 
-1. Open this folder: `models.py`, `selectors.py`, `services.py` and `views.py` are a small slice of the fictional project Kestrel Dispatch. The files are text to read and edit; nothing here runs.
+1. Open this folder: `models.py`, `selectors.py`, `services.py` and `views.py` are a small slice of the fictional project Rookhill Dispatch. The files are text to read and edit; nothing here runs.
 2. Fix the six findings of the starter: a view that touches `.objects`, a service that takes `request`, a selector that writes, a query inside a loop, a service with two writes and no transaction, and SQL glued from user text. `models.py` needs no change.
 3. Keep every function the files define (the checker looks for them); fix them, do not delete them.
 4. Run `python -m checks lab-16`.

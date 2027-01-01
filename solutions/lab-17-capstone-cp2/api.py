@@ -1,4 +1,4 @@
-"""The HTTP API of Kestrel Dispatch (fictional)."""
+"""The HTTP API of Rookhill Dispatch (fictional)."""
 
 from rest_framework import serializers, viewsets
 from rest_framework.permissions import IsAuthenticated

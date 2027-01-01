@@ -1,4 +1,4 @@
-"""Rules and scores for the capstone (labs 16 to 18) over the synthetic project Kestrel Dispatch.
+"""Rules and scores for the capstone (labs 16 to 18) over the synthetic project Rookhill Dispatch.
 
 The rules read the text of the student's files with `ast`; nothing is imported or run. Every rule is a course rule.
 """

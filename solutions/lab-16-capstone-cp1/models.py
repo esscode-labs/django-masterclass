@@ -1,4 +1,4 @@
-"""Kestrel Dispatch (fictional). Models of the capstone project. Nothing to fix here."""
+"""Rookhill Dispatch (fictional). Models of the capstone project. Nothing to fix here."""
 
 from django.conf import settings
 from django.db import models

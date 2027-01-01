@@ -16,7 +16,6 @@ SHARED = [
     "checks/run.py",
     "checks/lib.py",
     "pytest.ini",
-    "requirements.txt",
     "templates/evidence.md",
     ".gitignore",
     "tests/conftest.py",
@@ -59,7 +58,7 @@ def test_no_real_addresses_or_long_hashes_or_pyc():
 def test_every_lab_has_both_readmes_and_a_solution_folder():
     labs = sorted(p.name for p in (ROOT / "labs").iterdir() if p.is_dir())
     sols = sorted(p.name for p in (ROOT / "solutions").iterdir() if p.is_dir())
-    assert labs == sols and len(labs) == 18
+    assert labs == sols and len(labs) == 24
     for name in labs:
         assert (ROOT / "labs" / name / "README.md").is_file(), name
         assert (ROOT / "labs" / name / "README.es.md").is_file(), name

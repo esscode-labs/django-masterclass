@@ -1,6 +1,6 @@
 # Laboratorio 3: Revisa un registro de feature flags
 
-Lección 3 del curso «Django Masterclass: construye apps listas para producción». Unos 7 minutos. Trabaja en esta carpeta; ejecuta los comandos desde la raíz del playground. Nada de esto habla con un servidor ni con una red, y no hace falta tener Django instalado.
+Lección 3 del curso «Django a escala: arquitectura, consultas y tareas». Unos 7 minutos. Trabaja en esta carpeta; ejecuta los comandos desde la raíz del playground. Nada de esto habla con un servidor ni con una red, y no hace falta tener Django instalado.
 
 ## Tarea
 
